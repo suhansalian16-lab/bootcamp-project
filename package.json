@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "UPI Scam & Digital Payment Fraud Reporting Portal",
   "scripts": {
+    "start": "npm run start:all",
+    "start:all": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\start-app.ps1",
+    "stop:all": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\stop-app.ps1",
     "start:server": "cd server && npm start",
     "dev:server": "cd server && npm run dev",
     "dev:client": "cd client && npm run dev",

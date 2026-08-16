@@ -1,0 +1,14 @@
+{
+  "name": "upi-fraud-reporting-portal",
+  "version": "1.0.0",
+  "description": "UPI Scam & Digital Payment Fraud Reporting Portal",
+  "scripts": {
+    "start:server": "cd server && npm start",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build"
+  },
+  "keywords": ["upi", "fraud", "scam-reporting", "cyber-crime", "india-payments"],
+  "author": "",
+  "license": "ISC"
+}

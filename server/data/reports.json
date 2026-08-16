@@ -1,0 +1,197 @@
+[
+  {
+    "id": "RPT-2026-3002",
+    "reporterName": "Ananya Deshmukh",
+    "contactEmail": "ananya.d@example.com",
+    "contactPhone": "9822011234",
+    "incidentDate": "2026-08-16T06:53:00.000Z",
+    "paymentApp": "PhonePe",
+    "upiId": "cashback.phonepe.717@ybl",
+    "transactionRef": "423981717771",
+    "amount": 1890,
+    "incidentType": "Fake Collect Request",
+    "status": "Pending Review",
+    "severity": "High",
+    "description": "Scammer sent a PhonePe notification claiming I won ₹18,500 scratch card. Clicking approve debited ₹18,500 from my HDFC bank account instead.",
+    "evidenceUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800",
+    "fraudsterDetails": "WhatsApp Call from +91 91234 56789. Voice sounded like automated bot giving instructions in Hindi/English.",
+    "createdAt": "2026-08-16T12:24:06.452Z",
+    "updatedAt": "2026-08-16T12:24:06.452Z",
+    "investigatorNotes": [
+      {
+        "timestamp": "2026-08-16T12:24:06.452Z",
+        "note": "Report submitted successfully. Initial fraud ticket created."
+      }
+    ]
+  },
+  {
+    "id": "RPT-2026-9414",
+    "reporterName": "Ananya Deshmukh",
+    "contactEmail": "ananya.d@example.com",
+    "contactPhone": "9822011234",
+    "incidentDate": "2026-08-16T06:53:00.000Z",
+    "paymentApp": "PhonePe",
+    "upiId": "cashback.phonepe.528@ybl",
+    "transactionRef": "423981528771",
+    "amount": 18500,
+    "incidentType": "Fake Collect Request",
+    "status": "Pending Review",
+    "severity": "High",
+    "description": "Scammer sent a PhonePe notification claiming I won ₹18,500 scratch card. Clicking approve debited ₹18,500 from my HDFC bank account instead.",
+    "evidenceUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800",
+    "fraudsterDetails": "WhatsApp Call from +91 91234 56789. Voice sounded like automated bot giving instructions in Hindi/English.",
+    "createdAt": "2026-08-16T12:23:21.072Z",
+    "updatedAt": "2026-08-16T12:23:21.072Z",
+    "investigatorNotes": [
+      {
+        "timestamp": "2026-08-16T12:23:21.072Z",
+        "note": "Report submitted successfully. Initial fraud ticket created."
+      }
+    ]
+  },
+  {
+    "id": "RPT-2026-2733",
+    "reporterName": "Ananya Deshmukh",
+    "contactEmail": "ananya.d@example.com",
+    "contactPhone": "9822011234",
+    "incidentDate": "2026-08-16T06:51:00.000Z",
+    "paymentApp": "PhonePe",
+    "upiId": "cashback.phonepe.435@ybl",
+    "transactionRef": "423981435771",
+    "amount": 18500,
+    "incidentType": "Fake Collect Request",
+    "status": "Pending Review",
+    "severity": "High",
+    "description": "Scammer sent a PhonePe notification claiming I won ₹18,500 scratch card. Clicking approve debited ₹18,500 from my HDFC bank account instead.",
+    "evidenceUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800",
+    "fraudsterDetails": "WhatsApp Call from +91 91234 56789. Voice sounded like automated bot giving instructions in Hindi/English.",
+    "createdAt": "2026-08-16T12:22:00.497Z",
+    "updatedAt": "2026-08-16T12:22:00.497Z",
+    "investigatorNotes": [
+      {
+        "timestamp": "2026-08-16T12:22:00.497Z",
+        "note": "Report submitted successfully. Initial fraud ticket created."
+      }
+    ]
+  },
+  {
+    "id": "RPT-2026-8901",
+    "reporterName": "Aarav Sharma",
+    "contactEmail": "aarav.sharma@example.com",
+    "contactPhone": "9876543210",
+    "incidentDate": "2026-08-14T14:30",
+    "paymentApp": "Google Pay",
+    "upiId": "refund.support.gpay@okaxis",
+    "transactionRef": "423910847192",
+    "amount": 14500,
+    "incidentType": "Fake Collect Request",
+    "status": "Under Investigation",
+    "severity": "High",
+    "description": "Received a call claiming to be Google Pay Support offering a ₹500 cashback refund. The caller sent a collect request of ₹14,500 on GPay and convinced me to enter my UPI PIN, claiming PIN is required to receive funds.",
+    "evidenceUrl": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800",
+    "fraudsterDetails": "Caller ID: +91 99112 44332. Claimed to be Senior GPay Executive Rajesh Verma.",
+    "createdAt": "2026-08-14T15:10:00.000Z",
+    "updatedAt": "2026-08-15T09:20:00.000Z",
+    "investigatorNotes": [
+      {
+        "timestamp": "2026-08-15T09:20:00.000Z",
+        "note": "Case assigned to Cyber Crime Desk 4. Bank freeze notice sent to Axis Bank for VPA refund.support.gpay@okaxis."
+      }
+    ]
+  },
+  {
+    "id": "RPT-2026-8902",
+    "reporterName": "Priya Nair",
+    "contactEmail": "priya.nair@example.com",
+    "contactPhone": "9812345678",
+    "incidentDate": "2026-08-12T10:15",
+    "paymentApp": "PhonePe",
+    "upiId": "army.canteen.pay@ybl",
+    "transactionRef": "423819028471",
+    "amount": 35000,
+    "incidentType": "OLX / Impersonation Scam",
+    "status": "Escalated to CyberCell",
+    "severity": "Critical",
+    "description": "Posted a sofa listing on OLX. Buyer claimed to be an Indian Army Captain posted at Pune. Sent fake QR code stating army payment gateway requires advance scan to release fund. ₹35,000 debited in 2 transactions.",
+    "evidenceUrl": "",
+    "fraudsterDetails": "WhatsApp profile had army uniform photo. Phone: +91 88776 55443.",
+    "createdAt": "2026-08-12T11:00:00.000Z",
+    "updatedAt": "2026-08-13T14:45:00.000Z",
+    "investigatorNotes": [
+      {
+        "timestamp": "2026-08-13T14:45:00.000Z",
+        "note": "Escalated to State Cyber Crime Cell under Acknowledgement No. 209182390. Transaction flagged at NPCI switch level."
+      }
+    ]
+  },
+  {
+    "id": "RPT-2026-8903",
+    "reporterName": "Rohan Patel",
+    "contactEmail": "rohan.p@example.com",
+    "contactPhone": "9765432109",
+    "incidentDate": "2026-08-10T18:45",
+    "paymentApp": "Paytm",
+    "upiId": "paytm.merchant99281@paytm",
+    "transactionRef": "423719082341",
+    "amount": 2800,
+    "incidentType": "Fake Customer Care",
+    "status": "Resolved",
+    "severity": "Medium",
+    "description": "Searched Google for Paytm customer care helpline to query a pending payment. Dialed a sponsored ad number. Scammer guided me to install AnyDesk app and intercepted OTP.",
+    "evidenceUrl": "",
+    "fraudsterDetails": "Fake Helpline Number: 1800-999-XXXX advertised on search Engine.",
+    "createdAt": "2026-08-10T19:30:00.000Z",
+    "updatedAt": "2026-08-14T11:00:00.000Z",
+    "investigatorNotes": [
+      {
+        "timestamp": "2026-08-14T11:00:00.000Z",
+        "note": "Paytm fraud intelligence blocked the recipient wallet. Full chargeback of ₹2,800 credited back to victim's bank account."
+      }
+    ]
+  },
+  {
+    "id": "RPT-2026-8904",
+    "reporterName": "Meera Banerjee",
+    "contactEmail": "meera.b@example.com",
+    "contactPhone": "9654321098",
+    "incidentDate": "2026-08-15T09:00",
+    "paymentApp": "BHIM",
+    "upiId": "electricity.bill.pay@icici",
+    "transactionRef": "423987162534",
+    "amount": 8900,
+    "incidentType": "Electricity Bill Threat",
+    "status": "Pending Review",
+    "severity": "High",
+    "description": "SMS received stating: 'Dear customer, your power supply will be disconnected tonight at 9:30 PM due to unpaid bill. Pay immediately on UPI ID electricity.bill.pay@icici'. Panic paid ₹8,900.",
+    "evidenceUrl": "",
+    "fraudsterDetails": "SMS Header: VK-DISCOM-INFO. Callback number +91 94321 00987.",
+    "createdAt": "2026-08-15T10:15:00.000Z",
+    "updatedAt": "2026-08-15T10:15:00.000Z",
+    "investigatorNotes": []
+  },
+  {
+    "id": "RPT-2026-8905",
+    "reporterName": "Vikramaditya Rao",
+    "contactEmail": "v.rao@example.com",
+    "contactPhone": "9543210987",
+    "incidentDate": "2026-08-08T12:00",
+    "paymentApp": "Cred Pay",
+    "upiId": "cred.rewards.cash@postbank",
+    "transactionRef": "423598712390",
+    "amount": 4999,
+    "incidentType": "Phishing / Fake Web Link",
+    "status": "Rejected",
+    "severity": "Low",
+    "description": "Received WhatsApp link promising 10,000 Cred coins redeemable as cash. Entered UPI ID on fake web portal.",
+    "evidenceUrl": "",
+    "fraudsterDetails": "Phishing Domain: cred-rewards-claim-free.online",
+    "createdAt": "2026-08-08T13:00:00.000Z",
+    "updatedAt": "2026-08-09T16:00:00.000Z",
+    "investigatorNotes": [
+      {
+        "timestamp": "2026-08-09T16:00:00.000Z",
+        "note": "Report closed: No financial debit occurred as bank 2FA blocked the transaction attempt."
+      }
+    ]
+  }
+]
